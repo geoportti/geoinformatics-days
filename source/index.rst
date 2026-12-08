@@ -21,13 +21,19 @@ The event is held in English, and while it is a national gathering, participants
 .. teams of early-career researchers and students present solutions to real-world sustainability challenges using geospatial data and technologies. 
 .. Learn more at the `Geospatial Challenge Camp website <https://challenge-camp.geoportti.fi/>`_.
 
-.. When abstract submission opens on 9 December 2026, change the text to
-.. "Abstract submission is open until 8 February 2027." and add the submission button.
-.. admonition:: Sessions announced!
+.. After 8 February 2027, change this to say abstract submission is closed and remove the button.
+.. admonition:: Abstract submission is open!
     :class: todo
 
-    The sessions open for abstracts are now listed under :ref:`Open Sessions <open-sessions>`.
-    **Abstract submission opens 9 December 2026.**
+    Submit your abstract to one of the :ref:`special sessions <special-sessions>` or to a :ref:`general topic <topics-of-interest>`.
+    **Abstract submission is open until 8 February 2027.**
+
+    .. button-link:: https://submit.gi-days.fi/submit
+        :color: primary
+        :shadow:
+        :align: center
+
+        👉 Submit your abstract
 
 Important Dates
 ===============

@@ -18,7 +18,7 @@ Keynote speakers will be announced later.
 Parallel Sessions
 =================
 
-Sessions open for abstracts are listed on the :ref:`Submissions <open-sessions>` page.
+Special sessions open for abstracts are listed on the :ref:`Submissions <special-sessions>` page.
 The schedule of the parallel sessions will be published here later.
 
 .. Template for one accepted session (opens on click): copy it for each session and

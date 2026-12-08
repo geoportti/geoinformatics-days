@@ -6,49 +6,16 @@ Geoinformatics Research Days welcomes contributions from all areas of geospatial
 providing an open platform for sharing ideas, methods, and innovations across the discipline.
 We welcome contributions ranging from early-stage research and practical experiences to innovative methods and new ideas.
 
-.. _call-for-sessions:
-
-Call for Sessions
-=================
-
-We invite proposals for sessions. If you and your colleagues share a topic, question, or approach that deserves dedicated time,
-you are welcome to organize a session around it. This could be a regular session featuring presentations, a special themed session,
-a workshop, or another format of your choice. Sessions are typically 90 minutes long.
-
-Session organizers chair their session, review the abstracts submitted to it, and are encouraged to promote it in their networks.
-If a session receives only a few abstracts, it may be merged with a related session in discussion with the organizers.
-
-**A session proposal should include:**
-
-- A descriptive session title
-- The names, emails and affiliations of the organizers
-- A description of the session and its relevance, maximum 300 words
-- The preferred format (e.g. presentation session, panel, workshop, or discussion)
-
-The proposals will be reviewed by the organizing committee, and accepted sessions will be published on this website.
-
-**Propose your session by 27 November 2026.**
-
-.. Sessions and abstracts use the same submission link; the platform sends each to the right place
-.. and shows when submission opens (it's scheduled there). The abstract button below is hidden
-.. (commented out) until abstract submission opens on 9 December 2026.
-
-.. admonition:: Session proposals
-    :class: todo
-
-    Session proposals are closed. Sessions open for abstracts are listed under :ref:`Open Sessions <open-sessions>`.
-
-
 Call for Abstracts
 ==================
 
-Authors can submit an abstract to one of the :ref:`open sessions <open-sessions>` or to a :ref:`general topic <topics-of-interest>`.
+Authors can submit an abstract to one of the :ref:`special sessions <special-sessions>` or to a :ref:`general topic <topics-of-interest>`.
 **Submit your abstract by 8 February 2027.**
 
-.. _open-sessions:
+.. _special-sessions:
 
-Open Sessions
--------------
+Special Sessions
+----------------
 
 The sessions below accept abstracts. Click a session to read its description. 
 **Please contact the organizers at geoinfo-research-days@helsinki.fi if you wish to reach the session organizers. We will be happy to put you in touch.**
@@ -57,8 +24,6 @@ If your work doesn't fit any of them, submit it to one of the :ref:`general topi
 .. dropdown:: Early Warning Systems and Dynamic Risk Assessment for Cascading Climate Hazards: Integrating Earth Observation, GIS, and AI for Floods, Landslides, and Wildfires
     :name: session-1
     :class-container: grd-session
-
-    .. **Organizers:** Ankit Singh (National Institute of Oceanography and Applied Geophysics-OGS)
 
     **Format:** Presentation session
 
@@ -82,8 +47,6 @@ If your work doesn't fit any of them, submit it to one of the :ref:`general topi
     :name: session-2
     :class-container: grd-session
 
-    .. **Organizers:** Jhonatan Garrido-Lecca (Databricks; Senior Fellow for AI and Innovation, University of Redlands)
-
     **Format:** Presentation session
 
     Agentic AI has reached geography: large language models now answer questions about place, plan routes, and summarize spatial data. 
@@ -102,8 +65,6 @@ If your work doesn't fit any of them, submit it to one of the :ref:`general topi
 .. dropdown:: Transferable Representation Learning for Hyperspectral Imaging
     :name: session-3
     :class-container: grd-session
-
-    .. **Organizers:** Julius Pesonen (Finnish Geospatial Research Institute)
 
     **Format:** Presentation session
 
@@ -125,8 +86,6 @@ If your work doesn't fit any of them, submit it to one of the :ref:`general topi
     :name: session-4
     :class-container: grd-session
 
-    .. **Organizers:** Jussi Torkko (Digital Geography Lab, University of Helsinki),  Milad Malekzadeh (University of Helsinki)
-
     **Format:** Presentation session
 
     Cities increasingly need to understand and map their dynamics and unique characteristics to face global sustainability challenges and 
@@ -145,8 +104,6 @@ If your work doesn't fit any of them, submit it to one of the :ref:`general topi
 .. dropdown:: Human mobility insights from mobile big data
     :name: session-5
     :class-container: grd-session
-
-    **Organizers:** Christoph Fink (University of Innsbruck), Tuomas Väisänen (University of Helsinki)
 
     **Format:** Presentation session
 
@@ -202,17 +159,44 @@ from the platform, make sure to check your junk folder.**
 .. admonition:: Abstract submission
     :class: todo
 
-    Abstract submission **will open 9 December 2026**
+    Abstract submission **is open until 8 February 2027**.
 
-    .. When open, change the text above to "opens 9 December 2026 and closes 8 February 2027".
-    .. After 8 February 2027, change it to "Abstract submission is closed." and comment out the button again.
+    .. After 8 February 2027, change the text above to "Abstract submission is closed." and comment out the button again.
 
-    .. .. button-link:: https://submit.gi-days.fi/submit
-            :color: primary
-            :shadow:
-            :align: center
+    .. button-link:: https://submit.gi-days.fi/submit
+        :color: primary
+        :shadow:
+        :align: center
 
-            👉 Submit your abstract
+        👉 Submit your abstract
+
+
+.. _call-for-sessions:
+
+Call for Sessions
+=================
+
+The accepted sessions are listed under :ref:`Special Sessions <special-sessions>`.
+
+.. dropdown:: Session proposal guidelines (closed 27 November 2026)
+
+    We invite proposals for sessions. If you and your colleagues share a topic, question, or approach that deserves dedicated time,
+    you are welcome to organize a session around it. This could be a regular session featuring presentations, a special themed session,
+    a workshop, or another format of your choice. Sessions are typically 90 minutes long.
+
+    Session organizers chair their session, review the abstracts submitted to it, and are encouraged to promote it in their networks.
+    If a session receives only a few abstracts, it may be merged with a related session in discussion with the organizers.
+
+    **A session proposal should include:**
+
+    - A descriptive session title
+    - The names, emails and affiliations of the organizers
+    - A description of the session and its relevance, maximum 300 words
+    - The preferred format (e.g. presentation session, panel, workshop, or discussion)
+
+    The proposals will be reviewed by the organizing committee, and accepted sessions will be published on this website.
+
+    **Propose your session by 27 November 2026.**
 
 
 .. Program Committee
