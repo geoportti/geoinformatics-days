@@ -12,7 +12,7 @@ General Information
 Venue
 ======
 
-The event will be held at **Main Building, City Center Campus, University of Helsinki**, Helsinki, Finland. 
+The event will be held at **Main Building, University of Helsinki** (Fabianinkatu 33, 00170 Helsinki).
 
 
 .. The map is shared with the Home page (index.rst); edit it in _includes/venue_map.html.
