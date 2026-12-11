@@ -9,7 +9,7 @@ We welcome contributions ranging from early-stage research and practical experie
 Call for Abstracts
 ==================
 
-Authors can submit an abstract to one of the :ref:`special sessions <special-sessions>` or to a :ref:`general topic <topics-of-interest>`.
+Authors can submit an abstract to one of the :ref:`special sessions <special-sessions>` open for submissions or to a :ref:`general topic <topics-of-interest>`.
 **Submit your abstract by 8 February 2027.**
 
 .. _special-sessions:
@@ -17,7 +17,7 @@ Authors can submit an abstract to one of the :ref:`special sessions <special-ses
 Special Sessions
 ----------------
 
-The sessions below accept abstracts. Click a session to read its description. 
+The special sessions below accept abstracts. Click a session to read its description. 
 **Please contact the organizers at geoinfo-research-days@helsinki.fi if you wish to reach the session organizers. We will be happy to put you in touch.**
 If your work doesn't fit any of them, submit it to one of the :ref:`general topics <topics-of-interest>`.
 
@@ -99,7 +99,11 @@ If your work doesn't fit any of them, submit it to one of the :ref:`general topi
     heterogeneous, exhibiting various levels of quality and coverage. While many questions remain, there is also immense potential that 
     is yet to be fulfilled. Thus, novel exploration and approaches are needed to see what can ultimately be understood from the 
     street-level data, to advance topics such as urban planning, transportation research, and public health and wellbeing. In this 
-    session, we are looking for contributions that use street view imagery to advance our understanding of human-scale urban environments. We welcome contributions on topics including, but are not limited to, SVI-based modelling and fine-grained assessments of urban environments, use of semantic segmentation, vision-language models, and image-derived embeddings for scene evaluation, studies that validate existing SVI-derived measures or examine their reproducibility or transferability, generative artificial intelligence (GenAI), investigations into the associations between SVI-derived measures and health or wellbeing outcomes, and other novel contributions that include the use of SVI.
+    session, we are looking for contributions that use street view imagery to advance our understanding of human-scale urban environments. 
+    We welcome contributions on topics including, but are not limited to, SVI-based modelling and fine-grained assessments of urban environments, use of 
+    semantic segmentation, vision-language models, and image-derived embeddings for scene evaluation, studies that validate existing SVI-derived measures 
+    or examine their reproducibility or transferability, generative artificial intelligence (GenAI), investigations into the associations between 
+    SVI-derived measures and health or wellbeing outcomes, and other novel contributions that include the use of SVI.
 
 .. dropdown:: Human mobility insights from mobile big data
     :name: session-5
@@ -145,7 +149,7 @@ Submission Guidelines
 
 Presenters are invited to submit an abstract of a maximum of 300 words.
 
-Abstracts submitted to a session are reviewed by its organizers, and abstracts submitted to a general topic by the organizing committee.
+Abstracts submitted to a special session are reviewed by its organizers, and abstracts submitted to a general topic by the organizing committee.
 Accepted submissions will be selected for presentation at the *Geoinformatics Research Days 2027*.
 
 Abstract Submission
