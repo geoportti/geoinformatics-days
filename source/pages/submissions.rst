@@ -25,8 +25,6 @@ If your work doesn't fit any of them, submit it to one of the :ref:`general topi
     :name: session-1
     :class-container: grd-session
 
-    **Format:** Presentation session
-
     Climate-driven extremes are increasingly triggering interconnected and cascading hazards—such as post-wildfire debris flows, 
     rainfall-induced landslides, and compound flooding—that challenge traditional static hazard maps. Moving from reactive disaster 
     response to proactive resilience requires Early Warning Systems (EWS) capable of capturing real-time environmental changes and 
@@ -47,8 +45,6 @@ If your work doesn't fit any of them, submit it to one of the :ref:`general topi
     :name: session-2
     :class-container: grd-session
 
-    **Format:** Presentation session
-
     Agentic AI has reached geography: large language models now answer questions about place, plan routes, and summarize spatial data. 
     But an agent that answers from memory rather than from data will invent locations, misjudge distances, and fail silently on the 
     spatial reasoning that geographic work depends on. This session asks how AI agents can be taught to reason about place reliably, 
@@ -65,8 +61,6 @@ If your work doesn't fit any of them, submit it to one of the :ref:`general topi
 .. dropdown:: Transferable Representation Learning for Hyperspectral Imaging
     :name: session-3
     :class-container: grd-session
-
-    **Format:** Presentation session
 
     Representation learning has seen tremendous success as a pretraining step across applied deep learning tasks, particularly in 
     computer vision. Such computer vision applications range from remote sensing to facial recognition and medical imaging, with notable 
@@ -85,8 +79,6 @@ If your work doesn't fit any of them, submit it to one of the :ref:`general topi
 .. dropdown:: Understanding Cities at the Street Level: Methods and Applications of Street View Imagery
     :name: session-4
     :class-container: grd-session
-
-    **Format:** Presentation session
 
     Cities increasingly need to understand and map their dynamics and unique characteristics to face global sustainability challenges and 
     to improve the livelihoods of their citizens. However, while traditional approaches to quantifying urban environments have employed 
@@ -108,8 +100,6 @@ If your work doesn't fit any of them, submit it to one of the :ref:`general topi
 .. dropdown:: Human mobility insights from mobile big data
     :name: session-5
     :class-container: grd-session
-
-    **Format:** Presentation session
 
     Digital traces from mobile applications, mobile network signalling, and social media have transformed how researchers can observe 
     human movement at fine spatial and temporal scales. Such data come with their own limitations regarding sample size, spatio-temporal 
