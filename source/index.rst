@@ -80,9 +80,7 @@ Registration
 .. Places are limited, so we encourage you to register early to secure your spot.
 
 We warmly invite all interested in the field to participate, including researchers, industry professionals, 
-public sector experts, and students.
-
-.. **Participation is free of charge.**
+public sector experts, and students. **Participation is free of charge.**
 
 Registration will open in March 2027.
 
